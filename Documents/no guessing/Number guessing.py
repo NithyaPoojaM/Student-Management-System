@@ -1,5 +1,7 @@
 import random
 a= random.randint(1,100)
+print("Welcome to the Number Guessing Game")
+print("Enter a number from 1 to 100")
 while True:
     while True:   
         b=int(input("Enter your guess: "))
